@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		9095D6F72EE29DA0002B1A16 /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = 9095D6F62EE29DA0002B1A16 /* Alamofire */; };
+		9095D7862EE3D015002B1A16 /* Info.plist .plist in Resources */ = {isa = PBXBuildFile; fileRef = 9095D7852EE3D015002B1A16 /* Info.plist .plist */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		9095D6C82EDFEF3C002B1A16 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +32,7 @@
 		9095D6AE2EDFEF3B002B1A16 /* TechBank_Machinetest.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TechBank_Machinetest.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		9095D6C72EDFEF3C002B1A16 /* TechBank_MachinetestTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TechBank_MachinetestTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		9095D6D12EDFEF3C002B1A16 /* TechBank_MachinetestUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TechBank_MachinetestUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		9095D7852EE3D015002B1A16 /* Info.plist .plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist .plist"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -65,6 +71,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				9095D6F72EE29DA0002B1A16 /* Alamofire in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -88,6 +95,7 @@
 		9095D6A52EDFEF3B002B1A16 = {
 			isa = PBXGroup;
 			children = (
+				9095D7852EE3D015002B1A16 /* Info.plist .plist */,
 				9095D6B02EDFEF3B002B1A16 /* TechBank_Machinetest */,
 				9095D6CA2EDFEF3C002B1A16 /* TechBank_MachinetestTests */,
 				9095D6D42EDFEF3C002B1A16 /* TechBank_MachinetestUITests */,
@@ -125,6 +133,7 @@
 			);
 			name = TechBank_Machinetest;
 			packageProductDependencies = (
+				9095D6F62EE29DA0002B1A16 /* Alamofire */,
 			);
 			productName = TechBank_Machinetest;
 			productReference = 9095D6AE2EDFEF3B002B1A16 /* TechBank_Machinetest.app */;
@@ -208,6 +217,9 @@
 			);
 			mainGroup = 9095D6A52EDFEF3B002B1A16;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				9095D6F52EE29CC1002B1A16 /* XCRemoteSwiftPackageReference "Alamofire" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 9095D6AF2EDFEF3B002B1A16 /* Products */;
 			projectDirPath = "";
@@ -225,6 +237,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				9095D7862EE3D015002B1A16 /* Info.plist .plist in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -591,6 +604,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		9095D6F52EE29CC1002B1A16 /* XCRemoteSwiftPackageReference "Alamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Alamofire/Alamofire.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.10.2;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		9095D6F62EE29DA0002B1A16 /* Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9095D6F52EE29CC1002B1A16 /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = Alamofire;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 9095D6A62EDFEF3B002B1A16 /* Project object */;
 }
